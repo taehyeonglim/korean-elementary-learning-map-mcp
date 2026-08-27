@@ -10,8 +10,8 @@ import {
 } from './search.mjs';
 import { directEdges, learningPath } from './graph.mjs';
 import { buildRoadmap } from './roadmap.mjs';
+import { SERVER_INFO } from './version.mjs';
 
-const SERVER_INFO = { name: 'korean-elementary-learning-map', version: '0.5.0' };
 
 function emptyHint(store) {
   const subjects = store.curricula.map((c) => c.subjectKorean).join(', ');
@@ -50,7 +50,7 @@ export function createServer(store) {
     'about://korean-elementary-learning-map',
     {
       title: '데이터 출처·라이선스 안내',
-      description: '데이터 릴리스, 수량, 라이선스, 원문 미수록 고지',
+      description: '데이터 릴리스, 수량, 라이선스, 원문 수록 정책과 비보증 고지',
       mimeType: 'text/markdown',
     },
     async (uri) => ({

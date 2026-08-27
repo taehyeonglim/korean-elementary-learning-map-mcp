@@ -6,12 +6,12 @@
     "url": "https://github.com/taehyeonglim/korean-elementary-learning-map-mcp",
     "source": "github"
   },
-  "version": "0.5.1",
+  "version": "0.5.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "korean-elementary-learning-map-mcp",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "transport": {
         "type": "stdio"
       }

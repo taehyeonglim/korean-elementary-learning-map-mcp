@@ -126,7 +126,7 @@ test('검색 0건이면 힌트를 포함한다', async () => {
   assert.ok(payload.hint);
 });
 
-test('about 리소스에 라이선스·원문 미수록 고지가 있다', async () => {
+test('about 리소스에 라이선스·원문 수록 정책 고지가 있다', async () => {
   const client = await connect();
   const { contents } = await client.readResource({
     uri: 'about://korean-elementary-learning-map',

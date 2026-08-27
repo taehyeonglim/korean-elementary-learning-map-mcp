@@ -97,7 +97,21 @@ stdio 방식 MCP 서버를 지원하는 모든 클라이언트에서 동일한 �
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"smoke","version":"0.0.0"}}}' | npx -y korean-elementary-learning-map-mcp | head -1
 ```
 
-`"serverInfo":{"name":"korean-elementary-learning-map","version":"0.5.0"}`이 포함된 응답이 나오면 정상입니다.
+`"serverInfo":{"name":"korean-elementary-learning-map","version":"0.5.2"}`가 포함된 응답이 나오면 정상입니다.
+
+### 프로그램 API
+
+서버 애플리케이션이나 빌드 파이프라인에서는 stdio 자식 프로세스 없이 같은 검증 데이터를 직접 읽을 수 있습니다.
+
+```js
+import { createLearningMap } from 'korean-elementary-learning-map-mcp';
+
+const learningMap = createLearningMap();
+const standard = learningMap.getStandard('2수01-01');
+const topics = learningMap.searchTopics({ standardCode: '2수01-01' });
+```
+
+프로그램 API는 읽기 전용이며 MCP 서버와 동일하게 기동 시 데이터 파일의 SHA-256을 검증합니다.
 
 ## 사용법
 
@@ -286,6 +300,8 @@ node src/cli.mjs  # stdio 서버 직접 실행
 
 | 버전 | 내용 |
 | --- | --- |
+| **0.5.2** | 프로그램 API·TypeScript 선언 추가 · 패키지와 MCP 서버 버전 단일화 |
+| **0.5.1** | MCP 공식 레지스트리 메타데이터와 npm 문서 보강 |
 | **0.5.0** | 독립 레포 이전 · 성취기준 원문 620건 수록 · `search_standard_text`/`get_learning_roadmap` 추가 (도구 9종) |
 | 0.4.0 | 최초 npm 공개 (도구 7종, [원 데이터셋 레포](https://github.com/taehyeonglim/korean-elementary-learning-map)의 서브패키지) |
 
