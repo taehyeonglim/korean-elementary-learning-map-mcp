@@ -2,7 +2,7 @@
 
 ## 저작·라이선스
 
-**korean-elementary-learning-map-mcp**는 [taehyeonglim/korean-elementary-learning-map](https://github.com/taehyeonglim/korean-elementary-learning-map)의 v0.4 MCP 서브패키지에서 독립한 프로젝트로, MIT 라이선스를 따릅니다. 기반 데이터셋(성취기준 매핑 620, 주제 1,956, 선수관계 1,894, 클러스터 153)은 DECK(github.com/DECK6)이 독립 구축한 원저작물(MIT)이며, 그 저작권 고지를 유지합니다. 학습 그래프 접근은 Marble Skill Taxonomy(© Generative Spark, Inc.)에서 영감을 받았고 콘텐츠 복제는 없습니다.
+**korean-elementary-learning-map-mcp**는 taehyeonglim/korean-elementary-learning-map의 v0.4 MCP 서브패키지에서 독립한 프로젝트로, MIT 라이선스를 따릅니다. 기반 데이터셋(성취기준 매핑 620, 주제 1,956, 선수관계 1,894, 클러스터 153)은 DECK(github.com/DECK6)이 독립 구축한 원저작물(MIT)이며, 그 저작권 고지를 유지합니다. 학습 그래프 접근은 Marble Skill Taxonomy(© Generative Spark, Inc.)에서 영감을 받았고 콘텐츠 복제는 없습니다.
 
 ## 성취기준 원문 수록 정책 (v0.5 신규)
 

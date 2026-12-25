@@ -4,9 +4,11 @@
 [![CI](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**한국 초등 2022 개정 교육과정 학습 그래프를 AI가 조회하게 해주는 MCP(Model Context Protocol) 서버**입니다.
+**[DECK](https://github.com/DECK6)이 만든 [한국 초등 2022 개정 교육과정 학습 그래프](https://github.com/DECK6/korean-elementary-learning-map)를 AI가 조회하게 해주는 MCP(Model Context Protocol) 서버**입니다.
 Claude Desktop, Claude Code 등 MCP를 지원하는 AI 클라이언트에 설정 한 줄로 연결하면, AI가
 성취기준·학습 주제·선수관계를 직접 검색해서 답합니다.
+
+성취기준 매핑·학습 주제·선수관계·클러스터는 DECK의 데이터셋이고, 이 저장소는 여기에 MCP 서버와 성취기준 공식 원문을 더했습니다.
 
 | 데이터 | 수량 |
 | --- | ---: |
@@ -303,7 +305,7 @@ node src/cli.mjs  # stdio 서버 직접 실행
 | **0.5.2** | 프로그램 API·TypeScript 선언 추가 · 패키지와 MCP 서버 버전 단일화 |
 | **0.5.1** | MCP 공식 레지스트리 메타데이터와 npm 문서 보강 |
 | **0.5.0** | 독립 레포 이전 · 성취기준 원문 620건 수록 · `search_standard_text`/`get_learning_roadmap` 추가 (도구 9종) |
-| 0.4.0 | 최초 npm 공개 (도구 7종, [원 데이터셋 레포](https://github.com/taehyeonglim/korean-elementary-learning-map)의 서브패키지) |
+| 0.4.0 | 최초 npm 공개 (도구 7종, `taehyeonglim/korean-elementary-learning-map`의 서브패키지) |
 
 상세 이력은 [CHANGELOG.md](CHANGELOG.md) 참조.
 
