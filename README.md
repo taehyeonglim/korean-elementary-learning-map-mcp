@@ -244,7 +244,7 @@ AI가 데이터의 출처와 법적 성격을 확인할 때 읽습니다.
 - 성취기준 코드·구조·원문: 국가교육과정정보센터(NCIC)가 공개한 2022 개정 교육과정 고시 PDF 12종에서 추출.
   각 PDF의 URL·SHA-256은 [`pipeline/sources.json`](pipeline/sources.json)에 기록
 - 학습 주제·선수관계·클러스터: [DECK](https://github.com/DECK6)이 독립 구축한
-  [korean-elementary-learning-map](https://github.com/taehyeonglim/korean-elementary-learning-map) 데이터셋(MIT) 기반
+  [korean-elementary-learning-map](https://github.com/DECK6/korean-elementary-learning-map) 데이터셋(MIT) 기반
 - 원문 620건은 자동 추출 후 **전수 검증 게이트**(수량·코드 유효성·빈 원문·절취 오류)를 통과한 것만 수록
 
 ### 파일 구성
